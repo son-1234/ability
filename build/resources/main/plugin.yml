@@ -1,0 +1,15 @@
+name: Ability
+version: '1.0'
+main: son.ability.Main
+api-version: '1.21'
+author: son
+description: "능력자 ㅋㅋ "
+commands:
+  ab:
+    description: "능력 보기"
+    usage: "/ability <list|use [ability]>"
+    alisases: [ab, 능력자]
+
+
+
+

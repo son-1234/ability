@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="능력자">
+    <output-path>$PROJECT_DIR$/../../../작업물/마크 서버/TestServer/plugins</output-path>
+    <root id="archive" name="능력자.jar">
+      <element id="module-output" name="Ability.main" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+    </root>
+  </artifact>
+</component>
