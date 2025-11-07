@@ -1,0 +1,4 @@
+name: NewAbility
+version: '1.0'
+main: son.newAbility.Main
+api-version: '1.21'
